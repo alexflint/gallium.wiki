@@ -28,3 +28,6 @@ It is still early days - definitely too early to put dates on things - but I hop
 
 5. Some infrastructure
   - Set up per-platform CI
+
+### Maybe
+- Investigate headless mode
