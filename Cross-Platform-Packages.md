@@ -20,7 +20,7 @@ https://github.com/kardianos/osext
 - Need to also get cross platform data folder that is independent of application upgrades.
 
 
-## desktop notifications
+## Desktop notifications
 https://github.com/getlantern/systray
 - cross platform
 - well supported as its a big project using it.
