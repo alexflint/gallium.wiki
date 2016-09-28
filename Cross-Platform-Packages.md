@@ -50,5 +50,5 @@ https://github.com/keybase/go-updater
 ## Logging
 https://github.com/kirillDanshin/dlog
 - compile-time enabling. saves release runtime performance by excluding any logging logic if it wasn't enabled in compile-time.
-- supports two mode: default and `WithCaller`. the last shows where dlog functions was called from
+- supports three modes: default, buffered (thread-safe) and `WithCaller`. the last shows where dlog functions was called from
 - allows to simply `D`ump any variables
