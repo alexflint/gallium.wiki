@@ -46,3 +46,9 @@ https://github.com/inconshreveable/go-update
 https://github.com/keybase/go-updater
 - complex and handles lots more edge cases.
 - should be well supported as Keybase is a heavy golang user.
+
+## Logging
+https://github.com/kirillDanshin/dlog
+- compile-time enabling. saves release runtime performance by excluding any logging logic if it wasn't enabled in compile-time.
+- supports two mode: default and `WithCaller`. the last shows where dlog functions was called from
+- allows to simply `D`ump any variables
