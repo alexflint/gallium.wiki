@@ -52,3 +52,9 @@ https://github.com/kirillDanshin/dlog
 - compile-time enabling. saves release runtime performance by excluding any logging logic if it wasn't enabled in compile-time.
 - supports three modes: default, buffered (thread-safe) and `WithCaller`. the last shows where dlog functions was called from
 - allows to simply `D`ump any variables
+
+## Alternative Webviews
+
+https://github.com/knq/chromedp
+https://github.com/sourcegraph/go-webkit2
+
